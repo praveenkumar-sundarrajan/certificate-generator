@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="certificate" class="certificate">
+
+<h3>SURETI INSURANCE MARKETING PVT. LTD</h3>
+
+<h1>CERTIFICATE</h1>
+<h2>OF COMPLETION</h2>
+
+<p>Proudly Presented To</p>
+
+<h1 id="cname"></h1>
+
+<p>Course: <span id="ccourse"></span></p>
+
+<p>Date: <span id="cdate"></span></p>
+
+<p>Percentage: <span id="cpercentage"></span>%</p>
+
+<p><b>Certificate ID:</b> <span id="cid"></span></p>
+
+</div>
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("cid").innerText = params.get("id");
+
+// demo data (later we will connect MongoDB)
+document.getElementById("cname").innerText = "Praveen Kumar";
+document.getElementById("ccourse").innerText = "Java Full Stack";
+document.getElementById("cdate").innerText = "26-06-2026";
+document.getElementById("cpercentage").innerText = "95";
+</script>
+
+</body>
+</html>

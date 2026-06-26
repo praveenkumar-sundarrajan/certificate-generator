@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Certificate Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- QR CODE LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Certificate Generator</h1>
+
+<div class="form">
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="text" id="course" placeholder="Enter Course">
+<input type="date" id="date">
+<input type="number" id="percentage" placeholder="Percentage">
+
+<button onclick="generateCertificate()">
+Generate Certificate
+</button>
+
+</div>
+
+<hr>
+
+<div id="certificate" class="certificate">
+
+<h3>LITZ TECHNOLOGY</h3>
+
+<h1>CERTIFICATE</h1>
+<h2>OF COMPLETION</h2>
+
+<p>Proudly Presented To</p>
+
+<h1 id="cname">YOUR NAME</h1>
+
+<p>
+Has successfully completed
+<strong id="ccourse">Course</strong>
+</p>
+
+<p>Date : <span id="cdate"></span></p>
+
+<p>Percentage : <span id="cpercentage"></span>%</p>
+
+
+<p><b>Certificate ID:</b> <span id="cid"></span></p>
+
+
+<div id="qrcode"></div>
+
+<br><br>
+
+________________________
+
+<h4>GOWNTHAM</h4>
+<p>Center Head</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
